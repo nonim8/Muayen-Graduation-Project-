@@ -14,7 +14,7 @@ This repository is for Graduation Project 1 (GP1), which focuses on project plan
 
 The implementation and development of the system are planned for Graduation Project 2 (GP2).
 
-Proposed Technologies
+## Proposed Technologies
 
 Programming & AI: Python, YOLO-based models, PyTorch
 Development IDE: VS Code
