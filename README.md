@@ -16,16 +16,16 @@ The implementation and development of the system are planned for Graduation Proj
 
 ## Proposed Technologies
 
-Programming & AI: Python, YOLO-based models, PyTorch
-Development IDE: VS Code
-Database: SQLite
-Mobile Application: Flutter
-Report Generation: ReportLab
-Backend & Image Processing: FastAPI, OpenCV
-UI/Prototyping: Figma
-Diagram Design Tools: Canva, ChatGPT
-Version Control: Git and GitHub
-Hosting: To be decided in GP2
+- Programming & AI: Python, YOLO-based models, PyTorch
+- Development IDE: VS Code
+- Database: SQLite
+- Mobile Application: Flutter
+- Report Generation: ReportLab
+- Backend & Image Processing: FastAPI, OpenCV
+- UI/Prototyping: Figma
+- Diagram Design Tools: Canva, ChatGPT
+- Version Control: Git and GitHub
+- Hosting: To be decided in GP2
 
 ## Team Members
 - Bashayer Abdullah Alqahtani
