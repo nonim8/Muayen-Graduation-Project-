@@ -14,15 +14,18 @@ This repository is for Graduation Project 1 (GP1), which focuses on project plan
 
 The implementation and development of the system are planned for Graduation Project 2 (GP2).
 
-## Proposed Technologies
-- Python
-- OpenCV
-- YOLO-based models
-- PyTorch
-- FastAPI
-- Flutter
-- SQLite or MySQL
-- Git and GitHub
+Proposed Technologies
+
+Programming & AI: Python, YOLO-based models, PyTorch
+Development IDE: VS Code
+Database: SQLite
+Mobile Application: Flutter
+Report Generation: ReportLab
+Backend & Image Processing: FastAPI, OpenCV
+UI/Prototyping: Figma
+Diagram Design Tools: Canva, ChatGPT
+Version Control: Git and GitHub
+Hosting: To be decided in GP2
 
 ## Team Members
 - Bashayer Abdullah Alqahtani
